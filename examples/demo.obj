@@ -1,0 +1,15 @@
+# Synthetic geometry: one quad, one triangle, one bad face, one degenerate face.
+v 0 0 0
+v 1 0 0
+v 1 1 0
+v 0 1 0
+v 0 0 1
+v 9 9 9
+o panel
+g body
+f 1 2 3 4
+o support
+g trim decorative
+f -6 -5 -2
+f 1 1 3
+f 1 2 99
